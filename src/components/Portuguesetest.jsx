@@ -245,17 +245,17 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
               <div className="mb-6">
                 <div className="flex items-center justify-between mb-2">
                   <div>
-                    <h2 className="text-2xl font-bold text-[#394D5C]" data-testid="text-test-title">
+                    <h2 className="text-2xl font-bold text-[#1E3E71]" data-testid="text-test-title">
                       Portuguese Level Test
                     </h2>
-                    <p className="text-sm text-[#6B8299]">
+                    <p className="text-sm text-[#4A5D78]">
                       Question {currentQuestion + 1} of {questions.length}
                     </p>
                   </div>
                   <button
                     id="btn-test-close-quiz"
                     onClick={handleClose}
-                    className="text-[#6B8299] hover:text-[#394D5C] transition-colors"
+                    className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors"
                   >
                     <X className="w-5 h-5" />
                   </button>
@@ -266,13 +266,13 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                 {/* Progress Bar */}
                 <div className="w-full bg-[#E3E5E8] rounded-full h-2" data-testid="progress-test">
                   <div 
-                    className="bg-[#3BA9A3] h-2 rounded-full transition-all duration-300"
+                    className="bg-[#1F6A5C] h-2 rounded-full transition-all duration-300"
                     style={{ width: `${progress}%` }}
                   />
                 </div>
 
                 <div className="space-y-4">
-                  <h3 className="text-lg font-semibold text-[#394D5C]" data-testid={`text-question-${currentQuestion}`}>
+                  <h3 className="text-lg font-semibold text-[#1E3E71]" data-testid={`text-question-${currentQuestion}`}>
                     {questions[currentQuestion].question}
                   </h3>
 
@@ -283,21 +283,21 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                         onClick={() => handleAnswerSelect(index.toString())}
                         className={`flex items-center space-x-3 p-3 rounded-xl border-2 cursor-pointer transition-all ${
                           selectedAnswer === index 
-                            ? 'border-[#3BA9A3] bg-[#3BA9A3]/5' 
-                            : 'border-[#E3E5E8] hover:border-[#3BA9A3]/50'
+                            ? 'border-[#1F6A5C] bg-[#1F6A5C]/5' 
+                            : 'border-[#E3E5E8] hover:border-[#1F6A5C]/50'
                         }`}
                         data-testid={`option-${currentQuestion}-${index}`}
                       >
                         <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${
                           selectedAnswer === index 
-                            ? 'border-[#3BA9A3]' 
+                            ? 'border-[#1F6A5C]' 
                             : 'border-[#E3E5E8]'
                         }`}>
                           {selectedAnswer === index && (
-                            <div className="w-3 h-3 rounded-full bg-[#3BA9A3]" />
+                            <div className="w-3 h-3 rounded-full bg-[#1F6A5C]" />
                           )}
                         </div>
-                        <label className="flex-1 cursor-pointer text-[#394D5C]">
+                        <label className="flex-1 cursor-pointer text-[#1E3E71]">
                           {option}
                         </label>
                       </div>
@@ -310,7 +310,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                     id="btn-test-back"
                     onClick={handleBack}
                     disabled={currentQuestion === 0}
-                    className={`px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#394D5C] hover:bg-[#F5F6F7] transition-colors duration-200 flex items-center gap-2 ${
+                    className={`px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#1E3E71] hover:bg-[#F5F6F7] transition-colors duration-200 flex items-center gap-2 ${
                       currentQuestion === 0 ? 'opacity-50 cursor-not-allowed' : ''
                     }`}
                     data-testid="button-back"
@@ -322,7 +322,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                     id="btn-test-next"
                     onClick={handleNext}
                     disabled={selectedAnswer === null}
-                    className={`px-4 py-2 bg-[#3BA9A3] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200 flex items-center gap-2 ${
+                    className={`px-4 py-2 bg-[#1F6A5C] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200 flex items-center gap-2 ${
                       selectedAnswer === null ? 'opacity-50 cursor-not-allowed' : ''
                     }`}
                     data-testid="button-next"
@@ -341,17 +341,17 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
               <div className="mb-6">
                 <div className="flex items-center justify-between mb-2">
                   <div>
-                    <h2 className="text-2xl font-bold text-[#394D5C]" data-testid="text-email-title">
+                    <h2 className="text-2xl font-bold text-[#1E3E71]" data-testid="text-email-title">
                       Almost Done!
                     </h2>
-                    <p className="text-sm text-[#6B8299]">
+                    <p className="text-sm text-[#4A5D78]">
                       Enter your email to see your results and personalized course recommendation.
                     </p>
                   </div>
                   <button
                     id="btn-test-close-email"
                     onClick={handleClose}
-                    className="text-[#6B8299] hover:text-[#394D5C] transition-colors"
+                    className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors"
                     disabled={isSubmitting}
                   >
                     <X className="w-5 h-5" />
@@ -367,7 +367,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
 
               <form onSubmit={handleEmailSubmit} className="space-y-4">
                 <div>
-                  <label htmlFor="test-email" className="block text-sm font-medium text-[#394D5C] mb-2">
+                  <label htmlFor="test-email" className="block text-sm font-medium text-[#1E3E71] mb-2">
                     Email Address
                   </label>
                   <input
@@ -378,7 +378,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                     onChange={(e) => setEmail(e.target.value)}
                     required
                     disabled={isSubmitting}
-                    className="w-full h-12 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#3BA9A3] focus:border-transparent text-[#394D5C] disabled:bg-gray-50 disabled:cursor-not-allowed"
+                    className="w-full h-12 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F6A5C] focus:border-transparent text-[#1E3E71] disabled:bg-gray-50 disabled:cursor-not-allowed"
                     data-testid="input-test-email"
                   />
                 </div>
@@ -389,7 +389,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                     type="button"
                     onClick={() => setShowEmailCapture(false)}
                     disabled={isSubmitting}
-                    className="flex-1 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#394D5C] hover:bg-[#F5F6F7] transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="flex-1 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#1E3E71] hover:bg-[#F5F6F7] transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
                     data-testid="button-back-to-test"
                   >
                     Back to Test
@@ -398,7 +398,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                     id="btn-test-submit"
                     type="submit"
                     disabled={isSubmitting}
-                    className="flex-1 px-4 py-2 bg-[#3BA9A3] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="flex-1 px-4 py-2 bg-[#1F6A5C] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                     data-testid="button-show-results"
                   >
                     {isSubmitting ? (
@@ -421,17 +421,17 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
               <div className="mb-6">
                 <div className="flex items-center justify-between mb-2">
                   <div>
-                    <h2 className="text-2xl font-bold text-[#394D5C]" data-testid="text-results-title">
+                    <h2 className="text-2xl font-bold text-[#1E3E71]" data-testid="text-results-title">
                       Your Test Results
                     </h2>
-                    <p className="text-sm text-[#6B8299]">
+                    <p className="text-sm text-[#4A5D78]">
                       Check your email for your complete results and Portuguese starter guide!
                     </p>
                   </div>
                   <button
                     id="btn-test-close-results"
                     onClick={handleClose}
-                    className="text-[#6B8299] hover:text-[#394D5C] transition-colors"
+                    className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors"
                   >
                     <X className="w-5 h-5" />
                   </button>
@@ -440,22 +440,22 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
 
               <div className="space-y-6">
                 <div className="text-center p-8 bg-[#F5F6F7] rounded-xl">
-                  <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-[#3BA9A3]/10 mb-4">
-                    <CheckCircle2 className="w-10 h-10 text-[#3BA9A3]" />
+                  <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-[#1F6A5C]/10 mb-4">
+                    <CheckCircle2 className="w-10 h-10 text-[#1F6A5C]" />
                   </div>
-                  <div className="text-5xl font-bold mb-2 text-[#394D5C]" data-testid="text-score">
+                  <div className="text-5xl font-bold mb-2 text-[#1E3E71]" data-testid="text-score">
                     {score}/{questions.length}
                   </div>
-                  <p className="text-[#6B8299]">Questions Correct</p>
+                  <p className="text-[#4A5D78]">Questions Correct</p>
                 </div>
 
                 <div className="space-y-4">
                   <div className="p-6 border-2 border-[#E3E5E8] rounded-xl bg-white">
-                    <h4 className="font-semibold mb-2 text-[#394D5C]">Recommended Plan:</h4>
-                    <p className="text-lg font-bold text-[#3BA9A3] mb-2">
+                    <h4 className="font-semibold mb-2 text-[#1E3E71]">Recommended Plan:</h4>
+                    <p className="text-lg font-bold text-[#1F6A5C] mb-2">
                       {getRecommendation(score)}
                     </p>
-                    <p className="text-sm text-[#6B8299]">
+                    <p className="text-sm text-[#4A5D78]">
                       Based on your results, this plan will help you achieve your Portuguese goals.
                     </p>
                   </div>
@@ -465,7 +465,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                   <button
                     id="btn-test-close"
                     onClick={handleClose}
-                    className="flex-1 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#394D5C] hover:bg-[#F5F6F7] transition-colors duration-200"
+                    className="flex-1 px-4 py-2 border-2 border-[#E3E5E8] rounded-xl font-medium text-[#1E3E71] hover:bg-[#F5F6F7] transition-colors duration-200"
                     data-testid="button-close-results"
                   >
                     Close
@@ -476,7 +476,7 @@ export default function PortugueseTestModal({ open, onClose, onComplete }) {
                       handleClose();
                       window.open("https://iflilanguages.fillout.com/registration", "_blank", "noopener,noreferrer");
                     }}
-                    className="flex-1 px-4 py-2 bg-[#3BA9A3] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200"
+                    className="flex-1 px-4 py-2 bg-[#1F6A5C] text-white rounded-xl font-medium hover:bg-[#359690] transition-colors duration-200"
                     data-testid="button-enroll-from-test"
                   >
                     Enroll Now

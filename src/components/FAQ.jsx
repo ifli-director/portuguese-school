@@ -86,9 +86,9 @@ export default function FAQSection() {
     : filteredFaqs.filter(faq => faq.category === selectedCategory);
 
   return (
-    <section id="faq" className="relative py-24 md:py-32 px-6 bg-linear-to-b from-white via-[#F5F6F7] to-white overflow-hidden" data-testid="section-faq">
+    <section id="faq" className="relative py-16 md:py-24 px-6 bg-linear-to-b from-white via-[#F5F6F7] to-white overflow-hidden" data-testid="section-faq">
       {/* Background elements */}
-      <div className="absolute top-20 right-0 w-96 h-96 bg-[#3BA9A3]/5 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-0 w-96 h-96 bg-[#1F6A5C]/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 left-0 w-72 h-72 bg-[#FF8A5C]/5 rounded-full blur-3xl" />
 
       <div className="max-w-4xl mx-auto relative z-10">
@@ -96,10 +96,10 @@ export default function FAQSection() {
         <motion.div className="text-center mb-12" {...fadeInUp}>
           
 
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#394D5C]" data-testid="text-faq-headline">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]" data-testid="text-faq-headline">
             Frequently Asked Questions
           </h2>
-          <p className="text-xl text-[#6B8299] leading-relaxed">
+          <p className="text-xl text-[#4A5D78] leading-relaxed">
           Everything you need to know about the IFLI Immersion Experiences.
           </p>
         </motion.div>
@@ -115,24 +115,24 @@ export default function FAQSection() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
               >
-                <p className="text-[#6B8299]">No questions found matching &quot;{searchTerm}&quot;</p>
+                <p className="text-[#4A5D78]">No questions found matching &quot;{searchTerm}&quot;</p>
               </motion.div>
             ) : (
               displayedFaqs.map((faq, index) => (
                 <motion.div key={index} {...staggerItem(index)}>
                   <motion.div 
-                    className="bg-white border-2 border-[#E3E5E8] rounded-2xl overflow-hidden hover:border-[#3BA9A3]/30 transition-all duration-300"
+                    className="bg-white border-2 border-[#E3E5E8] rounded-2xl overflow-hidden hover:border-[#1F6A5C]/30 transition-all duration-300"
                     data-testid={`accordion-item-${index}`}
                     whileHover={{ boxShadow: "0px 10px 30px -10px rgba(0,0,0,0.1)" }}
                   >
                     <button
                       id={`btn-faq-${index}`}
                       onClick={() => toggleAccordion(index)}
-                      className="w-full text-left font-bold text-base px-6 py-6 flex items-center justify-between text-[#394D5C] hover:text-[#3BA9A3] transition-colors"
+                      className="w-full text-left font-bold text-base px-6 py-6 flex items-center justify-between text-[#1E3E71] hover:text-[#1F6A5C] transition-colors"
                     >
                       <span className="flex items-start gap-3 flex-1">
                         <CheckCircle className={`w-5 h-5 shrink-0 mt-0.5 ${
-                          openIndex === index ? "text-[#3BA9A3]" : "text-[#E3E5E8]"
+                          openIndex === index ? "text-[#1F6A5C]" : "text-[#E3E5E8]"
                         }`} />
                         {faq.question}
                       </span>
@@ -140,7 +140,7 @@ export default function FAQSection() {
                         animate={{ rotate: openIndex === index ? 180 : 0 }}
                         transition={{ duration: 0.3 }}
                       >
-                        <ChevronDown className="w-5 h-5 text-[#6B8299] shrink-0" />
+                        <ChevronDown className="w-5 h-5 text-[#4A5D78] shrink-0" />
                       </motion.div>
                     </button>
                     
@@ -154,11 +154,11 @@ export default function FAQSection() {
                           className="overflow-hidden"
                         >
                           <div className="px-6 pb-6 pl-14">
-                            <p className="text-[#6B8299] leading-relaxed text-base">
+                            <p className="text-[#4A5D78] leading-relaxed text-base">
                               {faq.answer}
                             </p>
                             <div className="mt-4">
-                              <span className="inline-block px-3 py-1 bg-[#3BA9A3]/10 text-[#3BA9A3] rounded-full text-xs font-medium">
+                              <span className="inline-block px-3 py-1 bg-[#1F6A5C]/10 text-[#1F6A5C] rounded-full text-xs font-medium">
                                 {faq.category}
                               </span>
                             </div>

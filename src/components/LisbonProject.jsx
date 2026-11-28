@@ -13,14 +13,14 @@ const fadeInUp = {
 
 export default function LisbonProject() {
   return (
-    <section className="relative py-24 md:py-32 px-6 bg-[#E5F4EF]">
+    <section className="relative py-16 md:py-24 px-6 bg-[#E5F4EF]">
       <div className="max-w-5xl mx-auto relative z-10">
         {/* Header */}
         <motion.div className="text-center mb-16" {...fadeInUp}>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-[#394D5C]">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-[#1E3E71]">
             Supporting Important Causes
           </h2>
-          <p className="text-xl text-[#6B8299] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
             At IFLI, we&apos;re proud to support organizations making a real difference in communities around the world.
           </p>
         </motion.div>
@@ -58,29 +58,29 @@ export default function LisbonProject() {
                   />
                 </div>
 
-                <h3 className="text-3xl md:text-4xl font-bold text-[#394D5C] mb-6">
+                <h3 className="text-3xl md:text-4xl font-bold text-[#1E3E71] mb-6">
                   Lisbon Project Association
                 </h3>
 
-                <p className="text-lg text-[#6B8299] leading-relaxed mb-8 max-w-2xl mx-auto">
+                <p className="text-lg text-[#4A5D78] leading-relaxed mb-8 max-w-2xl mx-auto">
                   At IFLI, we are proud to donate to the mission of the Lisbon Project Association.
                 </p>
 
                 <div className="space-y-4 mb-10">
-                  <p className="text-base text-[#394D5C] font-medium">
+                  <p className="text-base text-[#1E3E71] font-medium">
                     To learn more about the Lisbon Project and their impactful work,<br />
                     visit their website and follow them on social media:
                   </p>
 
                   {/* Social Links - Centered */}
-                  <div className="flex flex-col items-center gap-3 text-sm text-[#6B8299]">
+                  <div className="flex flex-col items-center gap-3 text-sm text-[#4A5D78]">
                     <div className="flex items-center gap-2">
                       <Globe className="w-4 h-4 text-teal-600" />
                       <a
                         href="https://www.lisbonproject.org"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#2D8B85] transition-colors"
+                        className="hover:underline text-[#174F45] transition-colors"
                       >
                         Website: www.lisbonproject.org
                       </a>
@@ -91,7 +91,7 @@ export default function LisbonProject() {
                         href="https://www.instagram.com/lisbonprojectassociation"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#2D8B85] transition-colors"
+                        className="hover:underline text-[#174F45] transition-colors"
                       >
                         Instagram: @lisbonprojectassociation
                       </a>
@@ -102,7 +102,7 @@ export default function LisbonProject() {
                         href="https://www.facebook.com/lisbonprojectassociation"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#2D8B85] transition-colors"
+                        className="hover:underline text-[#174F45] transition-colors"
                       >
                         Facebook: Lisbon Project Association
                       </a>
@@ -113,7 +113,7 @@ export default function LisbonProject() {
                         href="https://www.linkedin.com/company/lisbonprojectassociation/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#2D8B85] transition-colors"
+                        className="hover:underline text-[#174F45] transition-colors"
                       >
                         LinkedIn: Lisbon Project
                       </a>

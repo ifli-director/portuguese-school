@@ -127,11 +127,11 @@ export default function TestimonialsSection() {
     <section 
     
       id="testimonials" 
-      className="relative py-24 md:py-32 px-6 bg-linear-to-br from-white via-[#F5F6F7] to-white overflow-hidden" 
+      className="relative py-16 md:py-24 px-6 bg-linear-to-br from-white via-[#F5F6F7] to-white overflow-hidden" 
       data-testid="section-testimonials"
     >
       {/* Background decorative elements */}
-      <div className="absolute top-20 right-0 w-96 h-96 bg-[#3BA9A3]/5 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-0 w-96 h-96 bg-[#1F6A5C]/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 left-0 w-72 h-72 bg-[#FF8A5C]/5 rounded-full blur-3xl" />
 
       <div className="max-w-7xl mx-auto relative z-10">
@@ -139,10 +139,10 @@ export default function TestimonialsSection() {
         <motion.div className="text-center mb-20" {...fadeInUp}>
           
 
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#394D5C]" data-testid="text-testimonials-headline">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]" data-testid="text-testimonials-headline">
           Join Learners From Around the World
           </h2>
-          <p className="text-xl text-[#6B8299] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
           Real stories from real learners who became confident at speaking Portuguese in 10 weeks.
           </p>
         </motion.div>
@@ -156,7 +156,7 @@ export default function TestimonialsSection() {
           <motion.button
             id="btn-testimonials-prev"
             onClick={prevSlide}
-            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-20 w-12 h-12 bg-white border-2 border-[#E3E5E8] rounded-full flex items-center justify-center hover:bg-[#3BA9A3] hover:border-[#3BA9A3] hover:text-white transition-all duration-300 shadow-lg"
+            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-20 w-12 h-12 bg-white border-2 border-[#E3E5E8] rounded-full flex items-center justify-center hover:bg-[#1F6A5C] hover:border-[#1F6A5C] hover:text-white transition-all duration-300 shadow-lg"
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
             aria-label="Previous testimonials"
@@ -167,7 +167,7 @@ export default function TestimonialsSection() {
           <motion.button
             id="btn-testimonials-next"
             onClick={nextSlide}
-            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-20 w-12 h-12 bg-white border-2 border-[#E3E5E8] rounded-full flex items-center justify-center hover:bg-[#3BA9A3] hover:border-[#3BA9A3] hover:text-white transition-all duration-300 shadow-lg"
+            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-20 w-12 h-12 bg-white border-2 border-[#E3E5E8] rounded-full flex items-center justify-center hover:bg-[#1F6A5C] hover:border-[#1F6A5C] hover:text-white transition-all duration-300 shadow-lg"
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
             aria-label="Next testimonials"
@@ -203,7 +203,7 @@ export default function TestimonialsSection() {
                       data-testid={`card-testimonial-${currentIndex + index}`}
                       whileHover={{ 
                   
-                        borderColor: "#3BA9A3",
+                        borderColor: "#1F6A5C",
                         transition: { duration: 0.3 }
                       }}
                     >
@@ -214,7 +214,7 @@ export default function TestimonialsSection() {
 
                       {/* Quote icon */}
                       <div className="absolute top-6 right-6 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <Quote className="w-16 h-16 text-[#3BA9A3]" />
+                        <Quote className="w-16 h-16 text-[#1F6A5C]" />
                       </div>
 
                       {/* Star Rating */}
@@ -226,20 +226,20 @@ export default function TestimonialsSection() {
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{ delay: 0.5 + i * 0.05 }}
                           >
-                            <Star className="w-5 h-5 fill-[#3BA9A3] text-[#3BA9A3]" />
+                            <Star className="w-5 h-5 fill-[#1F6A5C] text-[#1F6A5C]" />
                           </motion.div>
                         ))}
                       </div>
                       
                       {/* Quote */}
-                      <p className="text-base leading-relaxed mb-6 text-[#394D5C] relative z-10">
+                      <p className="text-base leading-relaxed mb-6 text-[#1E3E71] relative z-10">
                         {testimonial.quote}
                       </p>
 
                       {/* Student Info */}
                       <div className="flex items-center gap-4 mb-4 relative z-10">
                         {/* <motion.div 
-                          className="relative w-14 h-14 rounded-full ring-2 ring-[#3BA9A3]/20 overflow-hidden" 
+                          className="relative w-14 h-14 rounded-full ring-2 ring-[#1F6A5C]/20 overflow-hidden" 
                           data-testid={`avatar-testimonial-${currentIndex + index}`}
                           whileHover={{ scale: 1.1, rotate: 5 }}
                         >
@@ -251,9 +251,9 @@ export default function TestimonialsSection() {
                           )}
                         </motion.div> */}
                         <div className="flex-1">
-                          <p className="font-bold text-base text-[#394D5C]">{testimonial.name}</p>
-                          {/* <p className="text-sm text-[#6B8299]">{testimonial.role}</p>
-                          <p className="text-xs text-[#6B8299]">{testimonial.country} {testimonial.location}</p> */}
+                          <p className="font-bold text-base text-[#1E3E71]">{testimonial.name}</p>
+                          {/* <p className="text-sm text-[#4A5D78]">{testimonial.role}</p>
+                          <p className="text-xs text-[#4A5D78]">{testimonial.country} {testimonial.location}</p> */}
                         </div>
                       </div>
 
@@ -267,7 +267,7 @@ export default function TestimonialsSection() {
                       </motion.div>
 
                       {/* Decorative corner */}
-                      <div className="absolute bottom-0 right-0 w-20 h-20 bg-linear-to-tl from-[#3BA9A3]/5 to-transparent rounded-tl-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                      <div className="absolute bottom-0 right-0 w-20 h-20 bg-linear-to-tl from-[#1F6A5C]/5 to-transparent rounded-tl-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     </motion.div>
                   </motion.div>
                 ))}
@@ -283,7 +283,7 @@ export default function TestimonialsSection() {
                 id={`btn-testimonials-dot-${index}`}
                 onClick={() => goToSlide(index)}
                 className={`h-2 rounded-full transition-all duration-300 ${
-                  currentIndex === index ? 'w-8 bg-[#3BA9A3]' : 'w-2 bg-[#E3E5E8]'
+                  currentIndex === index ? 'w-8 bg-[#1F6A5C]' : 'w-2 bg-[#E3E5E8]'
                 }`}
                 whileHover={{ scale: 1.2 }}
                 whileTap={{ scale: 0.9 }}
@@ -301,7 +301,7 @@ export default function TestimonialsSection() {
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
         >
-          <p className="text-lg text-[#6B8299] mb-4">
+          <p className="text-lg text-[#4A5D78] mb-4">
              Be our next success story
           </p>
          

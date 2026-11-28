@@ -71,7 +71,7 @@ export default function FinalCTASection() {
   }, []);
 
   return (
-    <section className="relative py-28 md:py-36 px-6 overflow-hidden" data-testid="section-final-cta">
+    <section className="relative py-20 md:py-28 px-6 overflow-hidden" data-testid="section-final-cta">
       <div className="absolute inset-0 bg-gradient-to-br from-[#1F6A5C] via-[#1B5B50] to-[#174F45]" />
 
       <motion.div
@@ -118,7 +118,7 @@ export default function FinalCTASection() {
 
       <div className="relative z-10 max-w-4xl mx-auto text-center text-white">
         <motion.h2
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight"
+          className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight"
           data-testid="text-final-cta-headline"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -179,7 +179,7 @@ export default function FinalCTASection() {
           href="https://iflilanguages.fillout.com/registration"
           target="_blank"
           rel="noopener noreferrer"
-          className="group relative inline-flex items-center gap-3 px-10 py-5 text-lg font-bold rounded-full bg-white text-[#2D8B85] overflow-hidden shadow-[0_20px_50px_-12px_rgba(0,0,0,0.3)] hover:shadow-[0_25px_60px_-12px_rgba(0,0,0,0.4)] transition-shadow duration-300"
+          className="group relative inline-flex items-center gap-3 px-10 py-5 text-lg font-bold rounded-full bg-white text-[#174F45] overflow-hidden shadow-[0_20px_50px_-12px_rgba(0,0,0,0.3)] hover:shadow-[0_25px_60px_-12px_rgba(0,0,0,0.4)] transition-shadow duration-300"
           data-testid="button-enroll-final"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

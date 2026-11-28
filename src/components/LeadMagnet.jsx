@@ -34,7 +34,7 @@ export default function LeadMagnetSection() {
   return (
     <section
       id="free-resources"
-      className="relative py-24 md:py-32 px-6 bg-linear-to-br from-[#1F6A5C] via-[#1B5B50] to-[#174F45] text-white overflow-hidden"
+      className="relative py-16 md:py-24 px-6 bg-linear-to-br from-[#1F6A5C] via-[#1B5B50] to-[#174F45] text-white overflow-hidden"
       data-testid="section-lead-magnet"
     >
       {/* Animated background elements */}
@@ -87,7 +87,7 @@ export default function LeadMagnetSection() {
               {/* Left Content */}
               <div className="order-2 md:order-1">
                 <motion.div
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-[#3BA9A3]/10 text-[#3BA9A3] rounded-full mb-6"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F6A5C]/10 text-[#1F6A5C] rounded-full mb-6"
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
@@ -98,13 +98,13 @@ export default function LeadMagnetSection() {
                 </motion.div>
 
                 <h2
-                  className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 tracking-tight text-[#394D5C]"
+                  className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 tracking-tight text-[#1E3E71]"
                   data-testid="text-lead-magnet-headline"
                 >
                   Get INSTANT Access to FREE SAMPLE RESOURCES
                 </h2>
 
-                <p className="text-lg text-[#6B8299] mb-6 leading-relaxed">
+                <p className="text-lg text-[#4A5D78] mb-6 leading-relaxed">
                   See how IFLI will help you speak Portuguese confidently, no commitment, just value.
                 </p>
 
@@ -121,10 +121,10 @@ export default function LeadMagnetSection() {
                         viewport={{ once: true }}
                         transition={{ delay: 0.3 + index * 0.1 }}
                       >
-                        <div className="w-8 h-8 rounded-full bg-[#3BA9A3]/10 flex items-center justify-center shrink-0">
-                          <IconComponent className="w-4 h-4 text-[#3BA9A3]" />
+                        <div className="w-8 h-8 rounded-full bg-[#1F6A5C]/10 flex items-center justify-center shrink-0">
+                          <IconComponent className="w-4 h-4 text-[#1F6A5C]" />
                         </div>
-                        <span className="text-[#394D5C]">{benefit.text}</span>
+                        <span className="text-[#1E3E71]">{benefit.text}</span>
                       </motion.div>
                     );
                   })}
@@ -164,7 +164,7 @@ export default function LeadMagnetSection() {
                 >
                   {/* Glow effect */}
                   <motion.div
-                    className="absolute -inset-4 bg-linear-to-r from-[#3BA9A3] to-[#FF8A5C] rounded-3xl opacity-20 blur-2xl"
+                    className="absolute -inset-4 bg-linear-to-r from-[#1F6A5C] to-[#FF8A5C] rounded-3xl opacity-20 blur-2xl"
                     animate={{
                       scale: [1, 1.1, 1],
                       opacity: [0.2, 0.3, 0.2],

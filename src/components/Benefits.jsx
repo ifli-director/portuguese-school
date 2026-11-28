@@ -75,7 +75,7 @@ export default function BenefitsSection() {
     <section 
       ref={sectionRef}
       id="benefits" 
-      className="relative py-24 md:py-32 px-6 bg-linear-to-br from-[#1F6A5C] via-[#1B5B50] to-[#174F45] text-white overflow-hidden"
+      className="relative py-16 md:py-24 px-6 bg-linear-to-br from-[#1F6A5C] via-[#1B5B50] to-[#174F45] text-white overflow-hidden"
       data-testid="section-benefits"
     >
       {/* Animated Background Elements */}
@@ -223,10 +223,10 @@ export default function BenefitsSection() {
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="text-xl font-bold mb-4 text-[#394D5C] relative z-10 group-hover:text-[#2D8B85] transition-colors duration-300">
+                  <h3 className="text-xl font-bold mb-4 text-[#1E3E71] relative z-10 group-hover:text-[#174F45] transition-colors duration-300">
                     {benefit.title}
                   </h3>
-                  <p className="text-[#6B8299] leading-relaxed relative z-10">
+                  <p className="text-[#4A5D78] leading-relaxed relative z-10">
                     {benefit.description}
                   </p>
 
@@ -243,7 +243,7 @@ export default function BenefitsSection() {
                     initial={{ x: -10 }}
                     whileHover={{ x: 0 }}
                   >
-                    <div className="w-8 h-8 rounded-full bg-linear-to-br from-[#3BA9A3] to-[#2D8B85] flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-full bg-linear-to-br from-[#1F6A5C] to-[#174F45] flex items-center justify-center">
                       <svg className="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>

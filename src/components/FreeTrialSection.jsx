@@ -62,11 +62,11 @@ export default function FreeTrialSection() {
   return (
     <section
       id="free-trial"
-      className="relative py-24 md:py-32 px-6 bg-gradient-to-b from-white via-[#F5F6F7] to-white overflow-hidden"
+      className="relative py-16 md:py-24 px-6 bg-gradient-to-b from-white via-[#F5F6F7] to-white overflow-hidden"
       data-testid="section-free-trial"
     >
       {/* Background decorative elements */}
-      <div className="absolute top-20 right-0 w-96 h-96 bg-[#3BA9A3]/5 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-0 w-96 h-96 bg-[#1F6A5C]/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 left-0 w-72 h-72 bg-[#FF8A5C]/5 rounded-full blur-3xl" />
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -75,12 +75,12 @@ export default function FreeTrialSection() {
          
 
           <h2
-            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#394D5C]"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]"
             data-testid="text-free-trial-headline"
           >
             Try a Session First
           </h2>
-          <p className="text-xl text-[#6B8299] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
             Not sure if this is right for you? Join a live session and experience our teaching method firsthand.
           </p>
         </motion.div>
@@ -99,10 +99,10 @@ export default function FreeTrialSection() {
               <motion.div
                 key={index}
                 className="flex items-center gap-2 px-4 py-2 bg-white border-2 border-[#E3E5E8] rounded-full"
-                whileHover={{ scale: 1.05, borderColor: "#3BA9A3" }}
+                whileHover={{ scale: 1.05, borderColor: "#1F6A5C" }}
               >
-                <IconComponent className="w-4 h-4 text-[#3BA9A3]" />
-                <span className="text-sm font-medium text-[#394D5C]">{benefit.text}</span>
+                <IconComponent className="w-4 h-4 text-[#1F6A5C]" />
+                <span className="text-sm font-medium text-[#1E3E71]">{benefit.text}</span>
               </motion.div>
             );
           })}
@@ -115,12 +115,12 @@ export default function FreeTrialSection() {
               <Link href={session.link} target="_blank" rel="noopener noreferrer" className="block h-full">
                 <motion.div
                   className={`relative p-6 bg-white rounded-2xl border-2 ${
-                    session.popular ? "border-[#3BA9A3]" : "border-[#E3E5E8]"
+                    session.popular ? "border-[#1F6A5C]" : "border-[#E3E5E8]"
                   } overflow-hidden h-full cursor-pointer`}
                   whileHover={{
                     y: -8,
                     boxShadow: "0px 20px 40px -10px rgba(0,0,0,0.15)",
-                    borderColor: "#3BA9A3",
+                    borderColor: "#1F6A5C",
                   }}
                   transition={{ duration: 0.3 }}
                 >
@@ -141,26 +141,26 @@ export default function FreeTrialSection() {
 
                   {/* Time */}
                   <div className="flex items-center gap-2 mb-3">
-                    <Clock className="w-5 h-5 text-[#3BA9A3]" />
-                    <span className="text-2xl font-bold text-[#394D5C]">{session.time}</span>
-                    <span className="text-sm text-[#6B8299]">UTC</span>
+                    <Clock className="w-5 h-5 text-[#1F6A5C]" />
+                    <span className="text-2xl font-bold text-[#1E3E71]">{session.time}</span>
+                    <span className="text-sm text-[#4A5D78]">UTC</span>
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-lg font-bold text-[#394D5C] mb-2">{session.title}</h3>
+                  <h3 className="text-lg font-bold text-[#1E3E71] mb-2">{session.title}</h3>
 
                   {/* Description */}
-                  <p className="text-sm text-[#6B8299] mb-4">{session.description}</p>
+                  <p className="text-sm text-[#4A5D78] mb-4">{session.description}</p>
 
                   {/* Virtual Badge & Register CTA */}
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-sm text-[#6B8299]">
+                    <div className="flex items-center gap-2 text-sm text-[#4A5D78]">
                       <Video className="w-4 h-4" />
                       <span>Virtual Session</span>
                     </div>
                     <div className={`flex items-center gap-1 text-sm font-semibold bg-gradient-to-r ${session.gradient} bg-clip-text text-transparent`}>
                       Register
-                      <ArrowRight className="w-4 h-4 text-[#3BA9A3]" />
+                      <ArrowRight className="w-4 h-4 text-[#1F6A5C]" />
                     </div>
                   </div>
                 </motion.div>
@@ -177,7 +177,7 @@ export default function FreeTrialSection() {
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
         >
-          <p className="text-sm text-[#6B8299]">
+          <p className="text-sm text-[#4A5D78]">
             🎁 Click on any session above to register!
           </p>
         </motion.div>

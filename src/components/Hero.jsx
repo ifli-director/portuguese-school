@@ -147,7 +147,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
           transition={{ duration: 0.8 }}
         >
           <h1
-            className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight tracking-tight"
+            className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight tracking-tight"
             data-testid="text-hero-headline"
           >
             {displayedText}

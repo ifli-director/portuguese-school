@@ -82,9 +82,9 @@ export default function AboutProgram() {
   ];
 
   return (
-    <section id="about" className="relative py-24 md:py-32 px-6 bg-linear-to-b from-white via-[#F5F6F7] to-white overflow-hidden" data-testid="section-about-program">
+    <section id="about" className="relative py-16 md:py-24 px-6 bg-linear-to-b from-white via-[#F5F6F7] to-white overflow-hidden" data-testid="section-about-program">
       {/* Background Decorative Elements */}
-      <div className="absolute top-20 right-0 w-72 h-72 bg-[#3BA9A3]/5 rounded-full blur-3xl" />
+      <div className="absolute top-20 right-0 w-72 h-72 bg-[#1F6A5C]/5 rounded-full blur-3xl" />
       <div className="absolute bottom-20 left-0 w-96 h-96 bg-[#FF8A5C]/5 rounded-full blur-3xl" />
       
       <div className="max-w-7xl mx-auto relative z-10">
@@ -97,16 +97,16 @@ export default function AboutProgram() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <span className="inline-flex items-center gap-2 px-4 py-2 bg-[#3BA9A3]/10 text-[#3BA9A3] rounded-full text-sm font-semibold">
+            <span className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F6A5C]/10 text-[#1F6A5C] rounded-full text-sm font-semibold">
               <Award className="w-4 h-4" />
               Comprehensive Program
             </span>
           </motion.div>
           
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#394D5C]" data-testid="text-about-headline">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]" data-testid="text-about-headline">
           About the Portuguese Immersion Experiences
           </h2>
-          <p className="text-xl text-[#6B8299] max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-3xl mx-auto leading-relaxed">
           An intensive 10-week Portuguese language program designed for busy professionals and anyone who wants to become a fluent and confident speaker of Portuguese.<br/> Real results, fast.
           </p>
         </motion.div>
@@ -132,7 +132,7 @@ export default function AboutProgram() {
               
               {/* Decorative border animation */}
               <motion.div
-                className="absolute -inset-4 bg-linear-to-r from-[#3BA9A3] to-[#FF8A5C] rounded-3xl opacity-20 blur-xl"
+                className="absolute -inset-4 bg-linear-to-r from-[#1F6A5C] to-[#FF8A5C] rounded-3xl opacity-20 blur-xl"
                 animate={{
                   scale: [1, 1.05, 1],
                   opacity: [0.2, 0.3, 0.2]
@@ -151,8 +151,8 @@ export default function AboutProgram() {
     viewport={{ once: true }}
     transition={{ duration: 0.6, delay: 0.1 }}
   >
-    <p className="text-lg leading-relaxed text-[#394D5C]">
-      The IFLI Immersion Experience is <span className="font-semibold text-[#3BA9A3]">more than just language sessions</span>. 
+    <p className="text-lg leading-relaxed text-[#1E3E71]">
+      The IFLI Immersion Experience is <span className="font-semibold text-[#1F6A5C]">more than just language sessions</span>. 
       It’s a complete learning ecosystem designed to get you speaking Portuguese with confidence.
     </p>
   </motion.div>
@@ -164,7 +164,7 @@ export default function AboutProgram() {
     viewport={{ once: true }}
     transition={{ duration: 0.6, delay: 0.2 }}
   >
-    <p className="text-lg leading-relaxed text-[#394D5C]">
+    <p className="text-lg leading-relaxed text-[#1E3E71]">
       You’ll learn from <span className="font-semibold text-[#1F6A5C]">experienced and qualified facilitators</span> in live, online interactive sessions 1 hour a day, from Monday to Friday.
       Every session is recorded so you can review anytime. Plus, you get access to our extensive Portuguese digital library.
     </p>
@@ -192,10 +192,10 @@ export default function AboutProgram() {
         viewport={{ once: true }}
         transition={{ delay: 0.4 + index * 0.1 }}
       >
-        <div className="w-6 h-6 rounded-full bg-[#3BA9A3]/10 flex items-center justify-center shrink-0">
-          <span className="text-[#3BA9A3] font-bold text-sm">{item.icon}</span>
+        <div className="w-6 h-6 rounded-full bg-[#1F6A5C]/10 flex items-center justify-center shrink-0">
+          <span className="text-[#1F6A5C] font-bold text-sm">{item.icon}</span>
         </div>
-        <span className="text-[#394D5C]">{item.text}</span>
+        <span className="text-[#1E3E71]">{item.text}</span>
       </motion.div>
     ))}
   </motion.div>
@@ -232,15 +232,15 @@ export default function AboutProgram() {
                     <IconComponent className="w-7 h-7 text-white" />
                   </motion.div>
 
-                  <h3 className="font-bold text-xl mb-2 text-[#394D5C] relative z-10">
+                  <h3 className="font-bold text-xl mb-2 text-[#1E3E71] relative z-10">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-[#6B8299] relative z-10">
+                  <p className="text-sm text-[#4A5D78] relative z-10">
                     {item.description}
                   </p>
 
                   {/* Decorative corner */}
-                  <div className="absolute top-0 right-0 w-20 h-20 bg-linear-to-br from-[#3BA9A3]/5 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <div className="absolute top-0 right-0 w-20 h-20 bg-linear-to-br from-[#1F6A5C]/5 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </motion.div>
               </motion.div>
             );
@@ -261,7 +261,7 @@ export default function AboutProgram() {
             return (
               <motion.div
                 key={index}
-                className="text-center p-8 bg-white rounded-2xl border-2 border-[#E3E5E8] hover:border-[#3BA9A3]/30 transition-all duration-300"
+                className="text-center p-8 bg-white rounded-2xl border-2 border-[#E3E5E8] hover:border-[#1F6A5C]/30 transition-all duration-300"
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -269,17 +269,17 @@ export default function AboutProgram() {
                 whileHover={{ y: -5 }}
               >
                 <motion.div
-                  className="w-16 h-16 mx-auto mb-4 rounded-full bg-linear-to-br from-[#3BA9A3] to-[#2D8B85] flex items-center justify-center"
+                  className="w-16 h-16 mx-auto mb-4 rounded-full bg-linear-to-br from-[#1F6A5C] to-[#174F45] flex items-center justify-center"
                   whileHover={{ rotate: 360 }}
                   transition={{ duration: 0.6 }}
                 >
                   <IconComponent className="w-8 h-8 text-white" />
                 </motion.div>
                 
-                <div className="text-4xl font-bold text-[#394D5C] mb-2">
+                <div className="text-4xl font-bold text-[#1E3E71] mb-2">
                   {isStatsInView && <CountUp end={stat.value} suffix={stat.suffix} />}
                 </div>
-                <div className="text-sm text-[#6B8299]">{stat.label}</div>
+                <div className="text-sm text-[#4A5D78]">{stat.label}</div>
               </motion.div>
             );
           })}

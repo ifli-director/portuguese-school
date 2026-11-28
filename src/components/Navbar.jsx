@@ -192,7 +192,7 @@ export default function Navbar({ onEnrollClick }) {
                   className={`block w-full text-left px-4 py-3 text-sm font-medium rounded-xl transition-all ${
                     activeSection === link.href.slice(1)
                       ? "bg-[#FF8A5C] text-white"
-                      : "hover:bg-[#FF8A5C]/10 text-[#394D5C] border-l-2 border-transparent hover:border-[#FF8A5C]"
+                      : "hover:bg-[#FF8A5C]/10 text-[#1E3E71] border-l-2 border-transparent hover:border-[#FF8A5C]"
                   }`}
                   data-testid={`link-mobile-${link.label.toLowerCase()}`}
                   initial={{ opacity: 0, x: -20 }}

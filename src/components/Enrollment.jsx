@@ -25,13 +25,13 @@ export default function EnrollmentModal({ open, onClose, selectedPlan }) {
       >
         {/* Header */}
         <div className="flex items-center justify-between p-6 border-b border-gray-200">
-          <h2 className="text-2xl font-bold text-[#394D5C]" data-testid="text-modal-title">
+          <h2 className="text-2xl font-bold text-[#1E3E71]" data-testid="text-modal-title">
             Pre-Enroll in Portuguese Immersion
           </h2>
           <button
             id="btn-enrollment-close"
             onClick={onClose}
-            className="text-[#6B8299] hover:text-[#394D5C] transition-colors"
+            className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors"
             aria-label="Close modal"
           >
             <X className="w-5 h-5" />
@@ -42,8 +42,8 @@ export default function EnrollmentModal({ open, onClose, selectedPlan }) {
         {isLoading && (
           <div className="absolute inset-0 flex items-center justify-center bg-white/80 rounded-xl z-10">
             <div className="text-center">
-              <Loader2 className="w-8 h-8 text-[#3BA9A3] animate-spin mx-auto mb-3" />
-              <p className="text-sm text-[#6B8299]">Loading enrollment form...</p>
+              <Loader2 className="w-8 h-8 text-[#1F6A5C] animate-spin mx-auto mb-3" />
+              <p className="text-sm text-[#4A5D78]">Loading enrollment form...</p>
             </div>
           </div>
         )}

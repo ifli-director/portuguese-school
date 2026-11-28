@@ -1,10 +1,18 @@
 @import "tailwindcss";
 
+/* Brand type scale: small text no smaller than 14px, body copy 16px */
+@theme {
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.6;
+}
+
 :root {
   --ifli-green-dark: #1f6a5c;
   --ifli-green-deep: #174f45;
   --ifli-green-light: #e5f4ef;
-  --ifli-ink: #24477d;
+  --ifli-ink: #1e3e71;
   --ifli-coral: #ff8057;
 }
 

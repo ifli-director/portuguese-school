@@ -27,7 +27,7 @@ export default function WhatsAppButton() {
     >
       {/* Tooltip */}
       <motion.div
-        className="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-white text-[#394D5C] px-4 py-2 rounded-lg shadow-lg whitespace-nowrap font-medium text-sm"
+        className="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-white text-[#1E3E71] px-4 py-2 rounded-lg shadow-lg whitespace-nowrap font-medium text-sm"
         initial={{ opacity: 0, x: 10 }}
         animate={{ opacity: isHovered ? 1 : 0, x: isHovered ? 0 : 10 }}
         transition={{ duration: 0.2 }}

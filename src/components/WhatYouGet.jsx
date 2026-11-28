@@ -83,10 +83,10 @@ export default function WhatYouGetSection({ onEnrollClick }) {
   ];
 
   return (
-    <section className="relative py-24 md:py-32 px-6 bg-white overflow-hidden" data-testid="section-what-you-get">
+    <section className="relative py-16 md:py-24 px-6 bg-white overflow-hidden" data-testid="section-what-you-get">
       {/* Background elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-        <div className="absolute top-20 right-0 w-96 h-96 bg-[#3BA9A3]/5 rounded-full blur-3xl" />
+        <div className="absolute top-20 right-0 w-96 h-96 bg-[#1F6A5C]/5 rounded-full blur-3xl" />
         <div className="absolute bottom-20 left-0 w-72 h-72 bg-[#FF8A5C]/5 rounded-full blur-3xl" />
       </div>
 
@@ -95,10 +95,10 @@ export default function WhatYouGetSection({ onEnrollClick }) {
         <motion.div className="text-center mb-20" {...fadeInUp}>
           
 
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#394D5C]" data-testid="text-deliverables-headline">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]" data-testid="text-deliverables-headline">
             Everything You Need to Succeed
           </h2>
-          <p className="text-xl text-[#6B8299] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
             A complete Portuguese learning ecosystem designed for maximum results.
           </p>
         </motion.div>
@@ -116,18 +116,18 @@ export default function WhatYouGetSection({ onEnrollClick }) {
             return (
               <motion.div
                 key={index}
-                className="text-center p-4 bg-white border-2 border-[#E3E5E8] rounded-xl hover:border-[#3BA9A3] transition-all"
+                className="text-center p-4 bg-white border-2 border-[#E3E5E8] rounded-xl hover:border-[#1F6A5C] transition-all"
                 whileHover={{ y: -5, scale: 1.05 }}
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
               >
-                <div className="w-12 h-12 mx-auto mb-2 rounded-xl bg-linear-to-br from-[#3BA9A3] to-[#2D8B85] flex items-center justify-center">
+                <div className="w-12 h-12 mx-auto mb-2 rounded-xl bg-linear-to-br from-[#1F6A5C] to-[#174F45] flex items-center justify-center">
                   <IconComponent className="w-6 h-6 text-white" />
                 </div>
-                <div className="text-sm font-bold text-[#394D5C] mb-1">{feature.title}</div>
-                <div className="text-xs text-[#6B8299]">{feature.description}</div>
+                <div className="text-sm font-bold text-[#1E3E71] mb-1">{feature.title}</div>
+                <div className="text-xs text-[#4A5D78]">{feature.description}</div>
               </motion.div>
             );
           })}
@@ -176,7 +176,7 @@ export default function WhatYouGetSection({ onEnrollClick }) {
                     className={`flex items-center gap-2 px-4 py-2 rounded-full font-medium transition-all ${
                       activeCategory === index
                         ? `bg-linear-to-r ${category.color} text-white shadow-lg`
-                        : 'bg-gray-100 text-[#6B8299] hover:bg-gray-200'
+                        : 'bg-gray-100 text-[#4A5D78] hover:bg-gray-200'
                     }`}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
@@ -206,7 +206,7 @@ export default function WhatYouGetSection({ onEnrollClick }) {
                       <div className={`w-12 h-12 rounded-xl bg-linear-to-br ${section.color} flex items-center justify-center`}>
                         <section.icon className="w-6 h-6 text-white" />
                       </div>
-                      <h3 className="text-2xl font-bold text-[#394D5C]">{section.category}</h3>
+                      <h3 className="text-2xl font-bold text-[#1E3E71]">{section.category}</h3>
                     </div>
                     
                     <ul className="space-y-3">
@@ -222,7 +222,7 @@ export default function WhatYouGetSection({ onEnrollClick }) {
                           <div className={`w-6 h-6 rounded-full bg-linear-to-br ${section.color} flex items-center justify-center shrink-0 mt-0.5`}>
                             <Check className="w-4 h-4 text-white" />
                           </div>
-                          <span className="text-base leading-relaxed text-[#394D5C]">{item}</span>
+                          <span className="text-base leading-relaxed text-[#1E3E71]">{item}</span>
                         </motion.li>
                       ))}
                     </ul>

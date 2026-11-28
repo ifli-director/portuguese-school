@@ -58,23 +58,18 @@ export default function PricingSection({ onSelectPlan }) {
       gradient: "from-blue-500 to-cyan-500",
     },
     {
-      name: "Full Experience",
+      name: "Online",
       price: "345€",
       subtitle: "All levels • 1 year access",
       description: "The complete live learning experience",
       icon: MessageCircle,
       iconColor: "from-orange-400 to-orange-600",
       features: [
-        { name: "Level assessment & feedback", included: true },
-        { name: "50hs of live online sessions", included: true },
-        { name: "50hs of session recordings", included: true },
-        { name: "Weekly group recap", included: true },
-        { name: "Digital library", included: true },
+        { name: "Access to 50hs of live online sessions", included: true },
+        { name: "Access to 50hs of sessions recordings", included: true },
+        { name: "Access to digital library", included: true },
         { name: "Exclusive WhatsApp Community", included: true },
-        { name: "Learning style assessment", included: false },
-        { name: "Weekly check-ins via WhatsApp", included: false },
-        { name: "4 × 30-min private 1-1 sessions included", included: false },
-        { name: "Additional private 1-1 classes at a reduced €30/hour", included: false },
+        { name: "Access to additional 1-1 support", included: false },
       ],
       cta: "Enroll Now",
       featured: true,
@@ -82,23 +77,18 @@ export default function PricingSection({ onSelectPlan }) {
       gradient: "from-orange-400 to-red-500",
     },
     {
-      name: "Premium Experience",
-      price: "445€",
+      name: "Premium",
+      price: "395€",
       subtitle: "All levels • 1 year access",
-      description: "For those looking for a more personalised learning experience",
+      description: "Maximum results with 1-on-1 support",
       icon: Crown,
       iconColor: "from-purple-400 to-purple-600",
       features: [
-        { name: "Level assessment & feedback", included: true },
-        { name: "50hs of live online sessions", included: true },
-        { name: "50hs of session recordings", included: true },
-        { name: "Weekly group recap", included: true },
-        { name: "Digital library", included: true },
+        { name: "Access to 50hs of live online sessions", included: true },
+        { name: "Access to 50hs of sessions recordings", included: true },
+        { name: "Access to digital library", included: true },
         { name: "Exclusive WhatsApp Community", included: true },
-        { name: "Learning style assessment", included: true },
-        { name: "Weekly check-ins via WhatsApp", included: true },
-        { name: "4 × 30-min private 1-1 sessions included", included: true },
-        { name: "Additional private 1-1 classes at a reduced €30/hour", included: true },
+        { name: "Access to additional 1-1 support", included: true },
       ],
       cta: "Go Premium",
       featured: false,
@@ -111,7 +101,7 @@ export default function PricingSection({ onSelectPlan }) {
     <section
       ref={sectionRef}
       id="pricing"
-      className="relative py-24 md:py-32 px-6 bg-[#E5F4EF] text-[#24477D] overflow-hidden"
+      className="relative py-16 md:py-24 px-6 bg-[#E5F4EF] text-[#1E3E71] overflow-hidden"
       data-testid="section-pricing"
     >
       <div className="absolute inset-x-0 top-0 h-2 bg-[#1F6A5C]" />
@@ -151,12 +141,12 @@ export default function PricingSection({ onSelectPlan }) {
           </motion.div>
 
           <h2
-            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#24477D]"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#1E3E71]"
             data-testid="text-pricing-headline"
           >
             Choose Your Learning Path
           </h2>
-          <p className="text-xl text-[#526A82] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
             Paid plans include 1 year access to materials.
             </p>
         </motion.div>
@@ -235,10 +225,10 @@ export default function PricingSection({ onSelectPlan }) {
                       <IconComponent className="w-8 h-8 text-white" />
                     </motion.div>
 
-                    <h3 className="text-2xl font-bold mb-2 text-[#394D5C]">
+                    <h3 className="text-2xl font-bold mb-2 text-[#1E3E71]">
                       {plan.name}
                     </h3>
-                    <p className="text-sm text-[#6B8299] mb-6 min-h-10">
+                    <p className="text-sm text-[#4A5D78] mb-6 min-h-10">
                       {plan.description}
                     </p>
 
@@ -252,7 +242,7 @@ export default function PricingSection({ onSelectPlan }) {
                         </span>
                       </div>
                     </div>
-                    <p className="text-sm text-[#6B8299] mt-3">
+                    <p className="text-sm text-[#4A5D78] mt-3">
                       {plan.subtitle}
                     </p>
                   </div>
@@ -283,7 +273,7 @@ export default function PricingSection({ onSelectPlan }) {
                         <span
                           className={`text-sm ${
                             feature.included
-                              ? "text-[#394D5C]"
+                              ? "text-[#1E3E71]"
                               : "text-gray-400"
                           }`}
                         >
@@ -333,10 +323,10 @@ export default function PricingSection({ onSelectPlan }) {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           <div className="bg-white rounded-2xl p-6 border border-[#C8DED6] text-center shadow-sm">
-            <p className="text-[#24477D] text-lg mb-3 font-semibold">
+            <p className="text-[#1E3E71] text-lg mb-3 font-semibold">
               Multiple Payment Options Available
             </p>
-            <p className="text-[#526A82] text-sm">
+            <p className="text-[#4A5D78] text-sm">
               We accept credit cards, MBWAY (Portugal), Bizum (Spain), and
               Revolut for your convenience. Choose your preferred payment method
               during checkout.
@@ -352,7 +342,7 @@ export default function PricingSection({ onSelectPlan }) {
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}
         >
-          <p className="text-[#526A82] text-sm">
+          <p className="text-[#4A5D78] text-sm">
             🔒 Secure payment • 💯 5-day money-back guarantee • 🌟 Join 200+
             happy learners
           </p>

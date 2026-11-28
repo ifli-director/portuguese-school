@@ -42,7 +42,7 @@ export default function FloatingCTA({ onEnrollClick }) {
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             data-testid="button-scroll-top"
           >
-            <ArrowUp className="h-5 w-5 text-[#394D5C]" />
+            <ArrowUp className="h-5 w-5 text-[#1E3E71]" />
           </button>
         </motion.div>
       )}

@@ -48,7 +48,7 @@ export default function Footer() {
   return (
     <footer className="relative bg-linear-to-b from-white to-[#F5F6F7] border-t border-[#E3E5E8]" data-testid="footer">
       {/* Decorative top wave */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#3BA9A3] via-[#FF8A5C] to-[#3BA9A3]" />
+      <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#1F6A5C] via-[#FF8A5C] to-[#1F6A5C]" />
 
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
@@ -71,7 +71,7 @@ export default function Footer() {
                 className="h-14 w-auto"
               />
             </motion.div>
-            <p className="text-[#6B8299] mb-6 leading-relaxed">
+            <p className="text-[#4A5D78] mb-6 leading-relaxed">
             Learn European Portuguese fast with live online sessions, inspiring Portuguese facilitators, and a global community.
             </p>
             
@@ -96,7 +96,7 @@ export default function Footer() {
           className={`block p-3 bg-white border-2 border-[#E3E5E8] rounded-xl transition-all duration-300 ${social.color} hover:text-white hover:border-transparent group`}
           data-testid={`button-social-${social.label.toLowerCase()}`}
         >
-          <IconComponent className="w-5 h-5 text-[#394D5C] group-hover:text-white transition-colors" />
+          <IconComponent className="w-5 h-5 text-[#1E3E71] group-hover:text-white transition-colors" />
         </Link>
       </motion.div>
     );
@@ -111,7 +111,7 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <h4 className="font-bold text-lg mb-6 text-[#394D5C]">Quick Links</h4>
+            <h4 className="font-bold text-lg mb-6 text-[#1E3E71]">Quick Links</h4>
             <ul className="space-y-3">
               {quickLinks.map((link, index) => (
                 <motion.li
@@ -123,10 +123,10 @@ export default function Footer() {
                 >
                   <a 
                     href={link.href} 
-                    className="text-[#6B8299] hover:text-[#3BA9A3] transition-colors flex items-center gap-2 group"
+                    className="text-[#4A5D78] hover:text-[#1F6A5C] transition-colors flex items-center gap-2 group"
                     data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#E3E5E8] group-hover:bg-[#3BA9A3] transition-colors" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#E3E5E8] group-hover:bg-[#1F6A5C] transition-colors" />
                     {link.label}
                   </a>
                 </motion.li>
@@ -141,7 +141,7 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <h4 className="font-bold text-lg mb-6 text-[#394D5C]">Contact Us</h4>
+            <h4 className="font-bold text-lg mb-6 text-[#1E3E71]">Contact Us</h4>
             <ul className="space-y-4">
 
 {/* PHONE */}
@@ -152,13 +152,13 @@ export default function Footer() {
   viewport={{ once: true }}
   transition={{ delay: 0.3 }}
 >
-  <div className="w-10 h-10 rounded-xl bg-[#3BA9A3]/10 flex items-center justify-center shrink-0">
-    <Phone className="w-5 h-5 text-[#3BA9A3]" />
+  <div className="w-10 h-10 rounded-xl bg-[#1F6A5C]/10 flex items-center justify-center shrink-0">
+    <Phone className="w-5 h-5 text-[#1F6A5C]" />
   </div>
 
   <Link
   href="https://wa.me/351933292112"
-  className="text-[#6B8299] text-sm hover:text-[#3BA9A3] transition"
+  className="text-[#4A5D78] text-sm hover:text-[#1F6A5C] transition"
 >
   +351 933 292 112
 </Link>
@@ -173,13 +173,13 @@ export default function Footer() {
   viewport={{ once: true }}
   transition={{ delay: 0.35 }}
 >
-  <div className="w-10 h-10 rounded-xl bg-[#3BA9A3]/10 flex items-center justify-center shrink-0">
-    <Mail className="w-5 h-5 text-[#3BA9A3]" />
+  <div className="w-10 h-10 rounded-xl bg-[#1F6A5C]/10 flex items-center justify-center shrink-0">
+    <Mail className="w-5 h-5 text-[#1F6A5C]" />
   </div>
 
   <Link
     href="mailto:info@iflimmersion.com"
-    className="text-[#6B8299] text-sm hover:text-[#3BA9A3] transition"
+    className="text-[#4A5D78] text-sm hover:text-[#1F6A5C] transition"
   >
    info@iflimmersion.com
   </Link>
@@ -198,7 +198,7 @@ export default function Footer() {
           transition={{ delay: 0.4 }}
         >
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="flex flex-col sm:flex-row items-center gap-2 text-sm text-[#6B8299]">
+            <div className="flex flex-col sm:flex-row items-center gap-2 text-sm text-[#4A5D78]">
               <p>© 2027 IFLI. All rights reserved.</p>
               <span className="hidden sm:inline">•</span>
               <Link
@@ -226,13 +226,13 @@ export default function Footer() {
             </div>
             
             {/* <div className="flex flex-wrap gap-6 text-sm">
-              <a href="#privacy" className="text-[#6B8299] hover:text-[#394D5C] transition-colors" data-testid="link-privacy">
+              <a href="#privacy" className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors" data-testid="link-privacy">
                 Privacy Policy
               </a>
-              <a href="#terms" className="text-[#6B8299] hover:text-[#394D5C] transition-colors" data-testid="link-terms">
+              <a href="#terms" className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors" data-testid="link-terms">
                 Terms of Service
               </a>
-              <a href="#refund" className="text-[#6B8299] hover:text-[#394D5C] transition-colors" data-testid="link-refund">
+              <a href="#refund" className="text-[#4A5D78] hover:text-[#1E3E71] transition-colors" data-testid="link-refund">
                 Refund Policy
               </a>
             </div> */}
@@ -244,7 +244,7 @@ export default function Footer() {
       <motion.button
         id="btn-scroll-top"
         onClick={scrollToTop}
-        className="fixed bottom-8 right-8 p-4 bg-linear-to-r from-[#3BA9A3] to-[#2D8B85] text-white rounded-full shadow-lg hover:shadow-xl transition-all z-40"
+        className="fixed bottom-8 right-8 p-4 bg-linear-to-r from-[#1F6A5C] to-[#174F45] text-white rounded-full shadow-lg hover:shadow-xl transition-all z-40"
         initial={{ opacity: 0, scale: 0 }}
         whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true }}
