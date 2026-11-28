@@ -226,7 +226,7 @@ function createJsonLd() {
         },
         {
           "@type": "Offer",
-          category: "Online Plan",
+          category: "Full Experience",
           price: "345",
           priceCurrency: "EUR",
           availability: "https://schema.org/InStock",
@@ -235,7 +235,7 @@ function createJsonLd() {
         },
         {
           "@type": "Offer",
-          category: "Premium Plan",
+          category: "Premium Experience",
           price: "395",
           priceCurrency: "EUR",
           availability: "https://schema.org/LimitedAvailability",

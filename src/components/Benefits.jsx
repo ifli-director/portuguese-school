@@ -140,7 +140,7 @@ export default function BenefitsSection() {
         }}
       />
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         {/* Header Section */}
         <motion.div className="text-center mb-20" {...fadeInUp}>
          

@@ -59,7 +59,7 @@ export default function PricingSection({ onSelectPlan }) {
       gradient: "from-blue-500 to-cyan-500",
     },
     {
-      name: "Full",
+      name: "Full Experience",
       price: "345€",
       subtitle: "All levels • 1 year access",
       description: "The complete online live learning experience",
@@ -79,7 +79,7 @@ export default function PricingSection({ onSelectPlan }) {
       gradient: "from-orange-400 to-red-500",
     },
     {
-      name: "Premium",
+      name: "Premium Experience",
       price: "395€",
       subtitle: "All levels • 1 year access",
       description: "Maximum results with 1-on-1 support",
@@ -128,7 +128,7 @@ export default function PricingSection({ onSelectPlan }) {
         />
       </div>
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         {/* Header Section */}
         <motion.div className="text-center mb-16" {...fadeInUp}>
           <motion.div
@@ -353,9 +353,9 @@ export default function PricingSection({ onSelectPlan }) {
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}
         >
-          <div className="inline-flex items-center gap-3 rounded-2xl border-2 border-[#1F6A5C] bg-white px-6 py-4 shadow-md">
-            <ShieldCheck className="w-8 h-8 shrink-0 text-[#1F6A5C]" aria-hidden="true" />
-            <p className="text-lg font-bold text-[#1F6A5C]">5-day money-back guarantee</p>
+          <div className="inline-flex items-center gap-3 rounded-2xl border-2 border-[#1E3E71] bg-white px-6 py-4 shadow-md">
+            <ShieldCheck className="w-8 h-8 shrink-0 text-[#1E3E71]" aria-hidden="true" />
+            <p className="text-lg font-bold text-[#1E3E71]">5-day money-back guarantee</p>
           </div>
           <p className="mt-5 text-[#4A5D78] text-sm">
             🔒 Secure payment • 🌟 Join 200+ happy learners
