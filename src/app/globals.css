@@ -20,6 +20,23 @@ html {
   scroll-behavior: smooth;
 }
 
+/*
+ * Laptops with Windows display scaling (125-150%) get a browser window of
+ * roughly 1280x650 CSS pixels, so the page looks oversized. On those screens
+ * only, scale every rem-based size down so the layout matches a standard
+ * 1080p display at 100%. Large monitors and unscaled screens are unaffected.
+ */
+@media (min-width: 1024px) and (max-width: 1535.98px) and (min-resolution: 1.25dppx) {
+  html {
+    font-size: 12px;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1535.98px) and (min-resolution: 1.45dppx) {
+  html {
+    font-size: 11px;
+  }
+}
+
 body {
   margin: 0;
   color: var(--ifli-ink);

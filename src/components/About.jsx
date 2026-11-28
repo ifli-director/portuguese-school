@@ -112,7 +112,7 @@ export default function AboutProgram() {
         </motion.div>
 
         {/* Main Content Grid */}
-        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+        <div className="grid lg:grid-cols-2 gap-16 items-center lg:items-start mb-20">
           {/* Image with Enhanced Effects */}
           <motion.div
             {...fadeInLeft}
@@ -143,7 +143,7 @@ export default function AboutProgram() {
           </motion.div>
 
           {/* Text Content */}
-          <motion.div className="space-y-8" {...fadeInRight}>
+          <motion.div className="space-y-8 lg:-mt-1.5" {...fadeInRight}>
   {/* Paragraph 1 */}
   <motion.div
     initial={{ opacity: 0, y: 20 }}

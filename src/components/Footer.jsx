@@ -50,7 +50,7 @@ export default function Footer() {
       {/* Decorative top wave */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#1F6A5C] via-[#FF8A5C] to-[#1F6A5C]" />
 
-      <div className="max-w-[1200px] mx-auto px-6 py-16">
+      <div className="max-w-[75rem] mx-auto px-6 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
           {/* Brand Section */}
           <motion.div
