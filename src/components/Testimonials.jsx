@@ -76,7 +76,14 @@ export default function TestimonialsSection() {
     
   ];
 
-  const cardsToShow = typeof window !== 'undefined' && window.innerWidth < 768 ? 1 : 3;
+  const [cardsToShow, setCardsToShow] = useState(1);
+
+  useEffect(() => {
+    const updateCards = () => setCardsToShow(window.innerWidth < 768 ? 1 : 3);
+    updateCards();
+    window.addEventListener("resize", updateCards);
+    return () => window.removeEventListener("resize", updateCards);
+  }, []);
   const maxIndex = testimonials.length - cardsToShow;
 
   const nextSlide = () => {
@@ -209,7 +216,7 @@ export default function TestimonialsSection() {
                     >
                       {/* Gradient overlay on hover */}
                       <motion.div
-                        className={`absolute inset-0 bg-linear-to-brr ${testimonial.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
+                        className={`absolute inset-0 bg-linear-to-br ${testimonial.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
                       />
 
                       {/* Quote icon */}
