@@ -168,6 +168,7 @@ export default function PricingSection({ onSelectPlan }) {
                 {...staggerItem(index)}
                 onHoverStart={() => setHoveredPlan(index)}
                 onHoverEnd={() => setHoveredPlan(null)}
+                className="h-full"
               >
                 <motion.div
                   className={`relative p-8 flex flex-col bg-white rounded-2xl overflow-hidden ${
@@ -175,10 +176,7 @@ export default function PricingSection({ onSelectPlan }) {
                       ? "shadow-[0px_30px_60px_-12px_rgba(0,0,0,0.25)] ring-2 ring-[#FF8A5C]"
                       : "shadow-[0px_20px_40px_-12px_rgba(0,0,0,0.15)]"
                   }`}
-                  style={{
-                    height: "100%",
-                    minHeight: hasBadge ? "720px" : "690px",
-                  }}
+                  style={{ height: "100%" }}
                   data-testid={`card-plan-${plan.name.toLowerCase()}`}
                   whileHover={{
                     y: -12,

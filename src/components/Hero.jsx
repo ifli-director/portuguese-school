@@ -126,7 +126,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
 
       {/* Main Content */}
       <motion.div
-        className="relative z-10 max-w-6xl mx-auto px-6 py-20 text-center text-white"
+        className="relative z-10 max-w-7xl xl:max-w-none mx-auto px-6 py-20 text-center text-white"
        
       >
         {/* Simplified Badge */}
@@ -147,7 +147,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
           transition={{ duration: 0.8 }}
         >
           <h1
-            className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight tracking-tight"
+            className="text-4xl md:text-5xl lg:text-6xl xl:text-[min(4.5rem,calc((100vw-3rem)/19))] font-extrabold leading-tight tracking-tight"
             data-testid="text-hero-headline"
           >
             {displayedText}
