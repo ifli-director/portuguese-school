@@ -217,7 +217,7 @@ function createJsonLd() {
       offers: [
         {
           "@type": "Offer",
-          category: "Free Sample",
+          category: "Free Taster",
           price: "0",
           priceCurrency: "EUR",
           availability: "https://schema.org/InStock",
@@ -226,7 +226,7 @@ function createJsonLd() {
         },
         {
           "@type": "Offer",
-          category: "Online Plan",
+          category: "Full Experience",
           price: "345",
           priceCurrency: "EUR",
           availability: "https://schema.org/InStock",
@@ -235,8 +235,8 @@ function createJsonLd() {
         },
         {
           "@type": "Offer",
-          category: "Premium Plan",
-          price: "395",
+          category: "Premium Experience",
+          price: "445",
           priceCurrency: "EUR",
           availability: "https://schema.org/LimitedAvailability",
           url: "https://iflimmersion.com/ifli-portuguese-language-immersion#pricing",
