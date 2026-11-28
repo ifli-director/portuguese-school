@@ -143,7 +143,7 @@ function createJsonLd() {
         "@type": "ContactPoint",
         telephone: "+351-933-292-112",
         contactType: "Customer Service",
-        email: "info@iflimmersion.com",
+        email: "hello@iflilanguages.com",
         availableLanguage: ["English", "Portuguese", "Spanish"],
       },
       sameAs: [

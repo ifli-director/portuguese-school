@@ -7,6 +7,7 @@ import {
   Zap,
   MessageCircle,
   Calendar,
+  ShieldCheck,
 } from "lucide-react";
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
@@ -48,8 +49,8 @@ export default function PricingSection({ onSelectPlan }) {
         { name: "Level assessment & feedback", included: true },
         { name: "Sample Google Classroom", included: true },
         { name: "Sample class recordings", included: true },
-        { name: "Free taster sessions", included: true },
         { name: "Sample digital library", included: true },
+        { name: "Free taster sessions", included: true },
         { name: "WhatsApp Community", included: true },
       ],
       cta: "Get Started",
@@ -58,18 +59,19 @@ export default function PricingSection({ onSelectPlan }) {
       gradient: "from-blue-500 to-cyan-500",
     },
     {
-      name: "Online",
+      name: "Full",
       price: "345€",
       subtitle: "All levels • 1 year access",
-      description: "The complete live learning experience",
+      description: "The complete online live learning experience",
       icon: MessageCircle,
       iconColor: "from-orange-400 to-orange-600",
       features: [
-        { name: "Access to 50hs of live online sessions", included: true },
-        { name: "Access to 50hs of sessions recordings", included: true },
-        { name: "Access to digital library", included: true },
+        { name: "Level assessment & feedback", included: true },
+        { name: "50hs of live online sessions", included: true },
+        { name: "50hs of session recordings", included: true },
+        { name: "Digital library", included: true },
         { name: "Exclusive WhatsApp Community", included: true },
-        { name: "Access to additional 1-1 support", included: false },
+        { name: "Additional 1-1 support included", included: false },
       ],
       cta: "Enroll Now",
       featured: true,
@@ -84,11 +86,12 @@ export default function PricingSection({ onSelectPlan }) {
       icon: Crown,
       iconColor: "from-purple-400 to-purple-600",
       features: [
-        { name: "Access to 50hs of live online sessions", included: true },
-        { name: "Access to 50hs of sessions recordings", included: true },
-        { name: "Access to digital library", included: true },
+        { name: "Level assessment & feedback", included: true },
+        { name: "50hs of live online sessions", included: true },
+        { name: "50hs of session recordings", included: true },
+        { name: "Digital library", included: true },
         { name: "Exclusive WhatsApp Community", included: true },
-        { name: "Access to additional 1-1 support", included: true },
+        { name: "Additional 1-1 support included*", included: true, note: "*4 × 30-min or 2 × 1-hour private sessions included" },
       ],
       cta: "Go Premium",
       featured: false,
@@ -135,8 +138,11 @@ export default function PricingSection({ onSelectPlan }) {
             transition={{ duration: 2, repeat: Infinity }}
           >
             <Sparkles className="w-4 h-4" />
-            <span className="text-sm font-semibold">
-              Limited Seats Available - {getNextCourseLabel()}
+            <span className="text-sm font-semibold text-center leading-snug">
+              Limited Seats Available
+              <span className="hidden sm:inline"> - </span>
+              <br className="sm:hidden" />
+              {getNextCourseLabel()}
             </span>
           </motion.div>
 
@@ -278,6 +284,11 @@ export default function PricingSection({ onSelectPlan }) {
                           }`}
                         >
                           {feature.name}
+                          {feature.note && (
+                            <span className="block mt-1 text-xs text-[#4A5D78]">
+                              {feature.note}
+                            </span>
+                          )}
                         </span>
                       </motion.li>
                     ))}
@@ -342,9 +353,12 @@ export default function PricingSection({ onSelectPlan }) {
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}
         >
-          <p className="text-[#4A5D78] text-sm">
-            🔒 Secure payment • 💯 5-day money-back guarantee • 🌟 Join 200+
-            happy learners
+          <div className="inline-flex items-center gap-3 rounded-2xl border-2 border-[#1F6A5C] bg-white px-6 py-4 shadow-md">
+            <ShieldCheck className="w-8 h-8 shrink-0 text-[#1F6A5C]" aria-hidden="true" />
+            <p className="text-lg font-bold text-[#1F6A5C]">5-day money-back guarantee</p>
+          </div>
+          <p className="mt-5 text-[#4A5D78] text-sm">
+            🔒 Secure payment • 🌟 Join 200+ happy learners
           </p>
         </motion.div>
       </div>

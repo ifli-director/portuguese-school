@@ -80,8 +80,28 @@ export function getNextCourseLabel(now = new Date()) {
   return formatCourseRange(getNextCourse(now));
 }
 
+const MONTHS_LONG = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+
+// Midnight in Lisbon on the given date, so every visitor sees the same countdown.
+function lisbonMidnight([year, month, day]) {
+  const utc = Date.UTC(year, month - 1, day);
+  const hourInLisbon = Number(
+    new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Lisbon", hour: "2-digit", hourCycle: "h23" }).format(new Date(utc))
+  );
+  return new Date(utc - hourInLisbon * 60 * 60 * 1000);
+}
+
 export function getNextCourseStart(now = new Date()) {
-  return toLocalDate(getNextCourse(now).start);
+  return lisbonMidnight(getNextCourse(now).start);
+}
+
+// e.g. "18 January 2027"
+export function getNextCourseStartLabel(now = new Date()) {
+  const [year, month, day] = getNextCourse(now).start;
+  return `${day} ${MONTHS_LONG[month - 1]} ${year}`;
 }
 
 export function getNextCourseIso(now = new Date()) {

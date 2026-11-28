@@ -178,10 +178,10 @@ export default function Footer() {
   </div>
 
   <Link
-    href="mailto:info@iflimmersion.com"
+    href="mailto:hello@iflilanguages.com"
     className="text-[#4A5D78] text-sm hover:text-[#1F6A5C] transition"
   >
-   info@iflimmersion.com
+   hello@iflilanguages.com
   </Link>
 </motion.li>
 </ul>

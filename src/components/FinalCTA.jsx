@@ -2,7 +2,7 @@
 import { useMemo, useState, useEffect } from "react";
 import { Lock, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
-import { getNextCourseLabel, getNextCourseStart } from "@/lib/courses";
+import { getNextCourseLabel, getNextCourseStart, getNextCourseStartLabel } from "@/lib/courses";
 
 function useCountdown(targetDate) {
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
@@ -127,7 +127,7 @@ export default function FinalCTASection() {
         >
           Your Portuguese Journey Starts
           <br />
-          <span className="text-white drop-shadow-sm">{nextCourseLabel}</span>
+          <span className="text-white drop-shadow-sm">{getNextCourseStartLabel()}</span>
         </motion.h2>
 
         <motion.p
@@ -216,7 +216,7 @@ export default function FinalCTASection() {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.5 }}
         >
-          🔒 Secure payment • 💯 5-day money-back guarantee
+          🔒 Secure payment • <span className="font-bold text-white">💯 5-day money-back guarantee</span>
         </motion.p>
       </div>
     </section>

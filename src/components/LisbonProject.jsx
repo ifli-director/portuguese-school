@@ -1,5 +1,5 @@
 "use client"
-import { ExternalLink, Globe, Users } from "lucide-react";
+import { ExternalLink, Facebook, Globe, Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -73,47 +73,47 @@ export default function LisbonProject() {
                   </p>
 
                   {/* Social Links - Centered */}
-                  <div className="flex flex-col items-center gap-3 text-sm text-[#4A5D78]">
-                    <div className="flex items-center gap-2">
-                      <Globe className="w-4 h-4 text-teal-600" />
+                  <div className="mx-auto flex w-fit max-w-full flex-col items-start gap-3 text-sm text-[#4A5D78]">
+                    <div className="flex items-start gap-2 text-left">
+                      <Globe className="mt-1 w-4 h-4 shrink-0 text-[#1F6A5C]" />
                       <a
                         href="https://www.lisbonproject.org"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#174F45] transition-colors"
+                        className="break-words hover:underline text-[#174F45] transition-colors"
                       >
                         Website: www.lisbonproject.org
                       </a>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <Users className="w-4 h-4 text-teal-600" />
+                    <div className="flex items-start gap-2 text-left">
+                      <Instagram className="mt-1 w-4 h-4 shrink-0 text-[#1F6A5C]" />
                       <a
                         href="https://www.instagram.com/lisbonprojectassociation"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#174F45] transition-colors"
+                        className="break-words hover:underline text-[#174F45] transition-colors"
                       >
                         Instagram: @lisbonprojectassociation
                       </a>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <Users className="w-4 h-4 text-teal-600" />
+                    <div className="flex items-start gap-2 text-left">
+                      <Facebook className="mt-1 w-4 h-4 shrink-0 text-[#1F6A5C]" />
                       <a
                         href="https://www.facebook.com/lisbonprojectassociation"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#174F45] transition-colors"
+                        className="break-words hover:underline text-[#174F45] transition-colors"
                       >
                         Facebook: Lisbon Project Association
                       </a>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <Users className="w-4 h-4 text-teal-600" />
+                    <div className="flex items-start gap-2 text-left">
+                      <Linkedin className="mt-1 w-4 h-4 shrink-0 text-[#1F6A5C]" />
                       <a
                         href="https://www.linkedin.com/company/lisbonprojectassociation/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline text-[#174F45] transition-colors"
+                        className="break-words hover:underline text-[#174F45] transition-colors"
                       >
                         LinkedIn: Lisbon Project
                       </a>

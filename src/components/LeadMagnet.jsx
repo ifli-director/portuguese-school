@@ -135,7 +135,7 @@ export default function LeadMagnetSection() {
                   href={CLASSROOM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group relative inline-flex w-full items-center justify-center rounded-full py-6 text-base font-semibold bg-linear-to-r from-[#FF8057] to-[#F2744D] text-white overflow-hidden shadow-lg"
+                  className="group relative inline-flex w-full items-center justify-center rounded-full px-6 py-5 md:py-6 text-center leading-snug text-base font-semibold bg-linear-to-r from-[#FF8057] to-[#F2744D] text-white overflow-hidden shadow-lg"
                   data-testid="button-download-guide"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
@@ -146,7 +146,7 @@ export default function LeadMagnetSection() {
                     whileHover={{ x: 0 }}
                     transition={{ duration: 0.3 }}
                   />
-                  <span className="relative z-10">
+                  <span className="relative z-10 block text-center">
                     Join Your Sample IFLI Google Classroom
                   </span>
                 </motion.a>
