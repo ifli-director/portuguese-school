@@ -21,7 +21,7 @@ export default function LisbonProject() {
             Supporting Important Causes
           </h2>
           <p className="text-xl text-[#4A5D78] max-w-2xl mx-auto leading-relaxed">
-            At IFLI, we&apos;re proud to support organizations making a real difference in communities around the world.
+            At IFLI, we&apos;re proud to support organisations making a real difference in communities around the world.
           </p>
         </motion.div>
 

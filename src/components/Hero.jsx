@@ -136,7 +136,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-6 py-3 rounded-full border border-white/30 mb-8"
         >
-          <span className="text-sm font-semibold">Enrollment Open</span>
+          <span className="text-sm font-semibold">Enrolment Open</span>
         </motion.div>
 
         {/* Headline */}
@@ -184,7 +184,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
             onClick={onEnrollClick}
             data-testid="button-enroll-hero"
           >
-            Enroll Now →
+            Enrol Now →
           </button>
           <Link  className="px-8 md:px-10 py-4 md:py-6 text-base md:text-lg font-semibold text-white rounded-full min-w-[200px] bg-transparent hover:bg-white/10 md:min-w-[220px] border-2 border-white/60 flex items-center justify-center gap-2" href="https://form.jotform.com/222385082740353" target="_blank" >
           

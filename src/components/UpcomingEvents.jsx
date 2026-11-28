@@ -49,7 +49,7 @@ export default function UpcomingEvents() {
             Not sure if IFLI is right for you? Come experience it for yourself.
             We regularly host free live events, open Q&A sessions, and Portuguese
             taster classes so you can get a feel for our method before you
-            enroll.
+            enrol.
           </p>
           <p>
             Browse upcoming events and save your spot - spaces are limited.

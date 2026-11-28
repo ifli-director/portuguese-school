@@ -99,7 +99,7 @@ export default function AboutProgram() {
           >
             <span className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F6A5C]/10 text-[#1F6A5C] rounded-full text-sm font-semibold">
               <Award className="w-4 h-4" />
-              Comprehensive Program
+              Comprehensive Programme
             </span>
           </motion.div>
           
@@ -107,7 +107,7 @@ export default function AboutProgram() {
           About the Portuguese Immersion Experiences
           </h2>
           <p className="text-xl text-[#4A5D78] max-w-3xl mx-auto leading-relaxed">
-          An intensive 10-week Portuguese language program designed for busy professionals and anyone who wants to become a fluent and confident speaker of Portuguese.<br/> Real results, fast.
+          An intensive 10-week Portuguese language programme designed for busy professionals and anyone who wants to become a fluent and confident speaker of Portuguese.<br/> Real results, fast.
           </p>
         </motion.div>
 

@@ -107,8 +107,8 @@ export default function Home() {
   const handleEnrollmentSubmit = (data) => {
     console.log('Enrollment submitted:', data);
     showToast(
-      "Enrollment Received!",
-      "We'll contact you within 24 hours to complete your enrollment."
+      "Enrolment Received!",
+      "We'll contact you within 24 hours to complete your enrolment."
     );
   };
 

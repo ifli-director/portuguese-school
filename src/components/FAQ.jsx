@@ -29,7 +29,7 @@ export default function FAQSection() {
     },
     {
       question: "I'm a complete beginner. Is this course right for me?",
-      answer: "Yes! These programs are designed for all levels, and they are extremely beneficial for beginners.",
+      answer: "Yes! These programmes are designed for all levels, and they are extremely beneficial for beginners.",
 
     },
     {

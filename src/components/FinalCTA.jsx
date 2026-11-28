@@ -53,7 +53,7 @@ function CountdownBox({ value, label }) {
 
 export default function FinalCTASection() {
   const whatsappNumber = "351933292112";
-  const whatsappMessage = encodeURIComponent("Hi! I'm interested in the Portuguese Immersion program and would like to secure a spot.");
+  const whatsappMessage = encodeURIComponent("Hi! I'm interested in the Portuguese Immersion programme and would like to secure a spot.");
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
   const nextCourseLabel = getNextCourseLabel();

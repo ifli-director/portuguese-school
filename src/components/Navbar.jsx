@@ -135,7 +135,7 @@ export default function Navbar({ onEnrollClick }) {
                 whileHover={{ x: 0 }}
                 transition={{ duration: 0.3 }}
               />
-              <span className="relative z-10">Enroll Now</span>
+              <span className="relative z-10">Enrol Now</span>
             </motion.button>
           </div>
 
@@ -219,7 +219,7 @@ export default function Navbar({ onEnrollClick }) {
                 transition={{ delay: 0.35 }}
                 whileTap={{ scale: 0.98 }}
               >
-                Enroll Now
+                Enrol Now
               </motion.button>
             </motion.div>
           )}

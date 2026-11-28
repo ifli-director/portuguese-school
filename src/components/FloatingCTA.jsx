@@ -34,7 +34,7 @@ export default function FloatingCTA({ onEnrollClick }) {
             onClick={onEnrollClick}
             data-testid="button-floating-enroll"
           >
-            Enroll Now
+            Enrol Now
           </button>
           
           <button

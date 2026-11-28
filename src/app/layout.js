@@ -28,7 +28,7 @@ export async function generateMetadata() {
   },
 
   description:
-    `Learn European Portuguese in just 10 weeks with IFLI's intensive immersion program. 50 hours of live online classes with inspiring Portuguese facilitators and small groups of 4–10 participants. Enrollment now open for ${nextCourseLabel}.`,
+    `Learn European Portuguese in just 10 weeks with IFLI's intensive immersion programme. 50 hours of live online classes with inspiring Portuguese facilitators and small groups of 4–10 participants. Enrollment now open for ${nextCourseLabel}.`,
 
   keywords: [
     "learn Portuguese",
@@ -73,13 +73,13 @@ export async function generateMetadata() {
     title:
       "IFLI Portuguese Immersion 2027 - Learn European Portuguese in 10 Weeks",
     description:
-      `Transform into a confident Portuguese speaker in 10 weeks. Live classes with inspiring Portuguese facilitators in groups of 4–10. Enrollment open for ${nextCourseLabel}.`,
+      `Transform into a confident Portuguese speaker in 10 weeks. Live classes with inspiring Portuguese facilitators in groups of 4–10. Enrolment open for ${nextCourseLabel}.`,
     images: [
       {
         url: "https://iflimmersion.com/ifli-portuguese-language-immersion/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "IFLI Portuguese Immersion Program",
+        alt: "IFLI Portuguese Immersion Programme",
       },
     ],
   },
@@ -88,7 +88,7 @@ export async function generateMetadata() {
     card: "summary_large_image",
     title: "IFLI Portuguese Immersion 2027 - Learn European Portuguese Fast",
     description:
-      `Speak Portuguese confidently in 10 weeks. 50 hours of live online classes with inspiring Portuguese facilitators. Enroll now for ${nextCourseLabel}!`,
+      `Speak Portuguese confidently in 10 weeks. 50 hours of live online classes with inspiring Portuguese facilitators. Enrol now for ${nextCourseLabel}!`,
     images: [
       "https://iflimmersion.com/ifli-portuguese-language-immersion/twitter-image.jpg",
     ],
@@ -161,7 +161,7 @@ function createJsonLd() {
       url: "https://iflimmersion.com/ifli-portuguese-language-immersion",
       name: "IFLI Portuguese Immersion 2027",
       description:
-        `Intensive 10-week European Portuguese immersion program, ${nextCourse.label}`,
+        `Intensive 10-week European Portuguese immersion programme, ${nextCourse.label}`,
       isPartOf: {
         "@id": "https://iflimmersion.com/",
       },
@@ -190,7 +190,7 @@ function createJsonLd() {
         "https://iflimmersion.com/ifli-portuguese-language-immersion#course",
       name: "IFLI Portuguese Immersion 2027",
       description:
-        "Intensive 10-week European Portuguese immersion program with 50 hours of live online classes, inspiring Portuguese facilitators, and proven results",
+        "Intensive 10-week European Portuguese immersion programme with 50 hours of live online classes, inspiring Portuguese facilitators, and proven results",
       provider: {
         "@id": "https://iflimmersion.com/#organization",
       },
@@ -288,7 +288,7 @@ function createJsonLd() {
           name: "Is this course right for complete beginners?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! These programs are designed for all levels and are extremely beneficial for beginners.",
+            text: "Yes! These programmes are designed for all levels and are extremely beneficial for beginners.",
           },
         },
         {
@@ -296,7 +296,7 @@ function createJsonLd() {
           name: "How much time do I need to commit each week?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You need to commit about an hour a day in Portuguese. This could be joining live sessions, watching recordings, or practicing Portuguese.",
+            text: "You need to commit about an hour a day in Portuguese. This could be joining live sessions, watching recordings, or practising Portuguese.",
           },
         },
         {
@@ -304,7 +304,7 @@ function createJsonLd() {
           name: "What's your refund policy?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "We offer a 5-day money-back guarantee for all our programs.",
+            text: "We offer a 5-day money-back guarantee for all our programmes.",
           },
         },
       ],

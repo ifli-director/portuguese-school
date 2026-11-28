@@ -72,7 +72,7 @@ export default function PricingSection({ onSelectPlan }) {
         { name: "Exclusive WhatsApp Community", included: true },
         { name: "Additional 1-1 support included", included: false },
       ],
-      cta: "Enroll Now",
+      cta: "Enrol Now",
       featured: true,
       badge: "Most Popular",
       gradient: "from-orange-400 to-red-500",
