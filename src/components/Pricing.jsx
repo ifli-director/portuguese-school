@@ -111,13 +111,14 @@ export default function PricingSection({ onSelectPlan }) {
     <section
       ref={sectionRef}
       id="pricing"
-      className="relative py-24 md:py-32 px-6 bg-linear-to-br from-[#3BA9A3] via-[#359690] to-[#2D8B85] text-white overflow-hidden"
+      className="relative py-24 md:py-32 px-6 bg-[#E5F4EF] text-[#24477D] overflow-hidden"
       data-testid="section-pricing"
     >
+      <div className="absolute inset-x-0 top-0 h-2 bg-[#1F6A5C]" />
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 right-10 w-96 h-96 bg-white/5 rounded-full blur-3xl"
+          className="absolute top-20 right-10 w-96 h-96 bg-white/60 rounded-full blur-3xl"
           animate={{
             scale: [1, 1.2, 1],
             x: [0, 30, 0],
@@ -150,12 +151,12 @@ export default function PricingSection({ onSelectPlan }) {
           </motion.div>
 
           <h2
-            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-white"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight text-[#24477D]"
             data-testid="text-pricing-headline"
           >
             Choose Your Learning Path
           </h2>
-          <p className="text-xl text-white/90 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-[#526A82] max-w-2xl mx-auto leading-relaxed">
             Paid plans include 1 year access to materials.
             </p>
         </motion.div>
@@ -331,11 +332,11 @@ export default function PricingSection({ onSelectPlan }) {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20 text-center">
-            <p className="text-white/90 text-lg mb-3 font-semibold">
+          <div className="bg-white rounded-2xl p-6 border border-[#C8DED6] text-center shadow-sm">
+            <p className="text-[#24477D] text-lg mb-3 font-semibold">
               Multiple Payment Options Available
             </p>
-            <p className="text-white/80 text-sm">
+            <p className="text-[#526A82] text-sm">
               We accept credit cards, MBWAY (Portugal), Bizum (Spain), and
               Revolut for your convenience. Choose your preferred payment method
               during checkout.
@@ -351,7 +352,7 @@ export default function PricingSection({ onSelectPlan }) {
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}
         >
-          <p className="text-white/80 text-sm">
+          <p className="text-[#526A82] text-sm">
             🔒 Secure payment • 💯 5-day money-back guarantee • 🌟 Join 200+
             happy learners
           </p>
