@@ -39,9 +39,9 @@ export async function getUpcomingEvents(site, limit = 3) {
   } else {
     const res = await fetch(
       `https://api.lu.ma/calendar/get-items?calendar_api_id=${LUMA_CALENDAR_ID}&period=future&pagination_limit=30`,
-      { next: { revalidate: 900 } }
+      { next: { revalidate: 900 }, headers: { accept: "application/json", "user-agent": "Mozilla/5.0 (compatible; IFLI-website)" } }
     );
-    if (!res.ok) throw new Error(`Luma ${res.status}`);
+    if (!res.ok) throw new Error(`Luma ${res.status}: ${(await res.text()).slice(0, 200)}`);
     entries = (await res.json()).entries || [];
   }
   const isPT = (n) => /portugu/i.test(n);
