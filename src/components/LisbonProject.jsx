@@ -29,7 +29,7 @@ const PARTNERS = [
     logo: "/partners/ai-monsoon.png",
     text: "Save, organise and send your best prompts to any AI in one click.",
     website: "https://aimonsoon.com",
-    cta: { label: "Contact here", href: "https://aimonsoon.com" },
+    cta: { label: "Contact here", href: "https://aimonsoon.com/contact" },
   },
   {
     name: "Maria Lisboa Boa",
@@ -37,7 +37,7 @@ const PARTNERS = [
     text: "Handmade Argentinian pastries, baked in Lisbon.",
     website: "https://marialisboaboa.com",
     instagram: "marialisboaboaok",
-    cta: { label: "Contact here", href: "https://marialisboaboa.com" },
+    cta: { label: "Contact here", href: "https://wa.me/351926902411" },
   },
   {
     name: "Life in Lisboa",
@@ -52,7 +52,7 @@ const PARTNERS = [
     wide: true,
     text: "IT consultancy helping businesses build, automate and scale.",
     website: "https://www.nextdigits.ma/en",
-    instagram: "nextdigits.ma",
+    instagram: "nextdigits",
     cta: { label: "Contact here", href: "https://www.nextdigits.ma/en" },
   },
 ];
