@@ -157,7 +157,7 @@ export default function UpcomingEvents() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 bg-[#1F6A5C] hover:bg-[#174F45] text-white font-semibold rounded-full transition-colors shadow-lg hover:shadow-xl"
           >
-            Book a free live online demo
+            Book a free taster session
             <ExternalLink className="w-5 h-5" />
           </Link>
         </motion.div>
