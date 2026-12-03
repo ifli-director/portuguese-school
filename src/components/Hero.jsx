@@ -172,7 +172,7 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
 
         {/* CTA Buttons */}
         <motion.div
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12"
+          className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center items-center mb-12"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
@@ -192,6 +192,15 @@ export default function HeroSection({ onEnrollClick, onTestClick }) {
               Take Free Test
      
           </Link>
+          <a
+            id="btn-taster-hero"
+            className="px-8 md:px-10 py-4 md:py-6 text-base md:text-lg font-semibold rounded-full min-w-[200px] md:min-w-[220px] bg-[#FF8057] text-white hover:bg-[#E96E48] transition-colors flex items-center justify-center"
+            href="https://luma.com/ifli-languages?utm_source=landing_pt&utm_medium=website&utm_campaign=winter27_demos"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book a free taster session
+          </a>
         </motion.div>
 
         {/* Stats */}

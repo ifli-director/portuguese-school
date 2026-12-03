@@ -11,7 +11,7 @@ const fadeInUp = {
   transition: { duration: 0.6, ease: "easeOut" },
 };
 
-const CALENDAR_URL = "https://luma.com/ifli-languages";
+const CALENDAR_URL = "https://luma.com/ifli-languages?utm_source=landing_pt&utm_medium=website&utm_campaign=winter27_demos";
 const TZ = "Europe/Lisbon";
 
 const fmt = (d, opts) => new Intl.DateTimeFormat("en-GB", { timeZone: TZ, ...opts }).format(new Date(d));
@@ -157,7 +157,7 @@ export default function UpcomingEvents() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 bg-[#1F6A5C] hover:bg-[#174F45] text-white font-semibold rounded-full transition-colors shadow-lg hover:shadow-xl"
           >
-            View the Full Calendar
+            Book a free live online demo
             <ExternalLink className="w-5 h-5" />
           </Link>
         </motion.div>
